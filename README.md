@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Gitlab&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Gitlab banner" />
 # MuseAi-Gitlab
 > My GitHub, replicated on GitLab. Join me at gitlab.com/fedpromptly.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -14,6 +13,15 @@
 My GitHub, replicated on GitLab.
 
 Everything I build lives on GitHub and is mirrored at gitlab.com/fedpromptly: 114 projects, each one live on its own GitLab Pages site.
+
+
+## How it works
+
+![Mirror pipeline: GitHub to GitLab to Pages](images/mirror-pipeline.png)
+
+![By the numbers: 114 projects, 114 Pages sites](images/by-the-numbers.png)
+
+![How to join in four steps](images/how-to-join.png)
 
 ## Join me on GitLab
 
