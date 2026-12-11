@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Gitlab
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "My GitHub, replicated on GitLab. Join me at gitlab.com/fedpromptly."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Gitlab"
+url: "https://museaibot.github.io/MuseAi-Gitlab/"
+license: MIT
+keywords:
+  - gitlab
+  - muse-ai
+  - museaibot
