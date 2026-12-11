@@ -1,5 +1,7 @@
 <div align="center">
 # MuseAi-Gitlab
+
+![Gitlab](assets/hero.svg)
 > My GitHub, replicated on GitLab. Join me at gitlab.com/fedpromptly.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
